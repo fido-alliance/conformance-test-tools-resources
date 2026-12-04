@@ -3,17 +3,52 @@
 
 ### Enterprise attestation (CTAP2.1+)
 
+To pass the enterprise attestation tests you need to set up the EP (Enterprise Attestation) on the authenticator with the RPID list, the EP certificate and the EP private key below.
 
-To pass enterprise attestation test you setup EP to these parameters:
+#### For Conformance Tools v1.9.3.5 and newer :
 
-RPID list:
+**RPID list**
 
 ```
 enterprisetest.certinfra.fidoalliance.org, ep.fidoalliance.co.nz
 ```
 
-EP Certificate:
+**EP Certificate**
+```
+-----BEGIN CERTIFICATE-----
+MIICvDCCAmGgAwIBAgIBAjAKBggqhkjOPQQDAjCBsDEvMC0GA1UEAwwmRklETzIg
+RW50ZXJwcmlzZSBBdHRlc3RhdGlvbiBURVNUIFJPT1QxJTAjBgkqhkiG9w0BCQEW
+FnRvb2xzQGZpZG9hbGxpYW5jZS5vcmcxFjAUBgNVBAoMDUZJRE8gQWxsaWFuY2Ux
+DDAKBgNVBAsMA0NXRzELMAkGA1UEBhMCVVMxCzAJBgNVBAgMAkNBMRYwFAYDVQQH
+DA1Nb3VudGFpbiBWaWV3MB4XDTI2MTIwNDE1NTA1NVoXDTMyMDUyNjE1NTA1NVow
+gc0xOjA4BgNVBAMMMUZJRE8yIEVudGVycHJpc2UgQXR0ZXN0YXRpb24gQkFUQ0gg
+S0VZIHByaW1lMjU2djExJTAjBgkqhkiG9w0BCQEWFnRvb2xzQGZpZG9hbGxpYW5j
+ZS5vcmcxFjAUBgNVBAoMDUZJRE8gQWxsaWFuY2UxIjAgBgNVBAsMGUF1dGhlbnRp
+Y2F0b3IgQXR0ZXN0YXRpb24xCzAJBgNVBAYTAlVTMQswCQYDVQQIDAJNWTESMBAG
+A1UEBwwJV2FrZWZpZWxkMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAErVHcdCw3
+f3g4LSo/QOnjrrWeRZPygsbEgvvW1xvafOwMXI6K090K9VZD8PwLDdfpCusOvE8S
+J9e8sKkVH0luEKNNMEswCQYDVR0TBAIwADAdBgNVHQ4EFgQUHtPpmq+JmrcQYaOu
+dH86lpbazmEwHwYDVR0jBBgwFoAUO3YPLaCUM535+XXxRi0Zs2+o5VIwCgYIKoZI
+zj0EAwIDSQAwRgIhAPn8aEZQH2BbF6y9AQQfyKBpIDFy53sEMLcgLQeI5qrXAiEA
+1JhwTCnzNE8jCvkyq19HEpx4b6B8GdeBfUJN1+j02Wg=
+-----END CERTIFICATE-----
+```
 
+**EP Certificate Private KEY**
+
+```
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIJXf4eE7P1NdnWWWfLNecw4DzAI8u33HXLZAp7dvAhZNoAoGCCqGSM49
+AwEHoUQDQgAErVHcdCw3f3g4LSo/QOnjrrWeRZPygsbEgvvW1xvafOwMXI6K090K
+9VZD8PwLDdfpCusOvE8SJ9e8sKkVH0luEA==
+-----END EC PRIVATE KEY-----
+```
+
+---
+
+#### (Legacy) EP Certificate for Conformance Tools v1.9.3.4 and earlier
+
+> **NOTE:** This certificate expired on **2026-11-03** and is no longer in use.
 ```
 -----BEGIN CERTIFICATE-----
 MIICmjCCAkCgAwIBAgIBATAKBggqhkjOPQQDAjCBsDEvMC0GA1UEAwwmRklETzIg
@@ -31,14 +66,4 @@ J9e8sKkVH0luEKMsMCowCQYDVR0TBAIwADAdBgNVHQ4EFgQUHtPpmq+JmrcQYaOu
 dH86lpbazmEwCgYIKoZIzj0EAwIDSAAwRQIhAI7XnL6PmeDPiAR+wOFaqkqj1/xT
 n48TZucDj7hti7FEAiAWaKX5YprJ+SeIOJFpLx/fsONJDKo9TBD0nO7Y2CgBJg==
 -----END CERTIFICATE-----
-```
-
-EP Certificate Private KEY
-
-```
------BEGIN EC PRIVATE KEY-----
-MHcCAQEEIJXf4eE7P1NdnWWWfLNecw4DzAI8u33HXLZAp7dvAhZNoAoGCCqGSM49
-AwEHoUQDQgAErVHcdCw3f3g4LSo/QOnjrrWeRZPygsbEgvvW1xvafOwMXI6K090K
-9VZD8PwLDdfpCusOvE8SJ9e8sKkVH0luEA==
------END EC PRIVATE KEY-----
 ```
